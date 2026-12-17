@@ -1,7 +1,7 @@
-#!/bin/bash
+find . -maxdepth 1 -type f | wc #!/bin/bash
 
 count_files() {
-    ls -1A | grep -v '^guessinggame.sh$' | wc -l
+    find . -maxdepth 1 -type f | wc -l
 }
 
 correct=$(count_files)
